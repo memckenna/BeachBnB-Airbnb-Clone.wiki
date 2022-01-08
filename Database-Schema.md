@@ -1,1 +1,1 @@
-Add Image
+![airbnb-database-schema](https://raw.githubusercontent.com/jdrichardsappacad/mod-5-extra-resources/main/assets/dbschemas/airbnb.jpg)
