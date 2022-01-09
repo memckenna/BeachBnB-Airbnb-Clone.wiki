@@ -19,13 +19,19 @@
 | startDate      | STRING(30)    | NOT NULL         |
 | endDate        | STRING(30)    | NOT NULL         |
 
+* userId references Users table
+* spotId references Spots table
+
 ## Reviews
 | Column Name    | Datatype      | Constraints      |
 |----------------|---------------|------------------|
 | id             | INTEGER       | PK, NOT NULL     |
 | userId         | INTEGER       | FK, NOT NULL     |
 | spotId         | INTEGER       | FK, NOT NULL     |
-| review.        | TEXT.         | NOT NULL         |
+| review         | TEXT          | NOT NULL         |
+
+* userId references Users table
+* spotId references Spots table
 
 
 ## Spots
@@ -41,4 +47,7 @@
 | lng            | DECIMAL       | NOT NULL         |
 | name           | STRING(30)    | NOT NULL         |
 | price          | NUMERIC(10,2) | NOT NULL         |
+
+* userId references Users table
+
 
