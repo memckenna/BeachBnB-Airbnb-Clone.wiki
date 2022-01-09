@@ -19,8 +19,8 @@
 | startDate      | STRING(30)    | NOT NULL         |
 | endDate        | STRING(30)    | NOT NULL         |
 
-* userId references Users table
-* spotId references Spots table
+* `userId` references `Users` table
+* `spotId` references `Spots` table
 
 ## Reviews
 | Column Name    | Datatype      | Constraints      |
@@ -30,8 +30,8 @@
 | spotId         | INTEGER       | FK, NOT NULL     |
 | review         | TEXT          | NOT NULL         |
 
-* userId references Users table
-* spotId references Spots table
+* `userId` references `Users` table
+* `spotId` references `Spots` table
 
 
 ## Spots
@@ -48,6 +48,7 @@
 | name           | STRING(30)    | NOT NULL         |
 | price          | NUMERIC(10,2) | NOT NULL         |
 
-* userId references Users table
+* `userId` references `Users` table
+
 
 
