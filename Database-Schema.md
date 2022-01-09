@@ -50,5 +50,13 @@
 
 * `userId` references `Users` table
 
+## Images
+| Column Name    | Datatype      | Constraints      |
+|----------------|---------------|------------------|
+| id             | INTEGER       | PK, NOT NULL     |
+| spotId         | INTEGER       | FK, NOT NULL     |
+| url            | STRING(256)   | NOT NULL, UNIQUE |
+
+* `spotId` references `Spots` table
 
 
