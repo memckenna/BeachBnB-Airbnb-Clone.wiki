@@ -44,7 +44,7 @@
 | state          | STRING(70)    | NOT NULL         |
 | country        | STRING(70)    | NOT NULL         |
 | zipcode        | INTEGER       | NOT NULL         |
-| name           | STRING(100)    | NOT NULL         |
+| name           | STRING(256)   | NOT NULL         |
 | price          | NUMERIC(10,2) | NOT NULL         |
 
 * `userId` references `Users` table
