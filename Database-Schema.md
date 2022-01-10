@@ -40,9 +40,9 @@
 | id             | INTEGER       | PK, NOT NULL     |
 | userId         | INTEGER       | FK, NOT NULL     |
 | address        | STRING(256)   | NOT NULL         |
-| city           | STRING(70)    | NOT NULL         |
-| state          | STRING(70)    | NOT NULL         |
-| country        | STRING(70)    | NOT NULL         |
+| city           | STRING(100)   | NOT NULL         |
+| state          | STRING(100)   | NOT NULL         |
+| country        | STRING(100)   | NOT NULL         |
 | zipcode        | INTEGER       | NOT NULL         |
 | name           | STRING(256)   | NOT NULL         |
 | price          | NUMERIC(10,2) | NOT NULL         |
