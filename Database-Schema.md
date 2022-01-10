@@ -43,8 +43,7 @@
 | city           | STRING(50)    | NOT NULL         |
 | state          | STRING(50)    | NOT NULL         |
 | country        | STRING(50)    | NOT NULL         |
-| lat            | DECIMAL       | NOT NULL         |
-| lng            | DECIMAL       | NOT NULL         |
+| zipcode        | INTEGER       | NOT NULL         |
 | name           | STRING(30)    | NOT NULL         |
 | price          | NUMERIC(10,2) | NOT NULL         |
 
