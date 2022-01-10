@@ -16,8 +16,8 @@
 | id             | INTEGER       | PK, NOT NULL     |
 | spotId         | INTEGER       | FK, NOT NULL     |
 | userId         | INTEGER       | FK, NOT NULL     |
-| startDate      | STRING(30)    | NOT NULL         |
-| endDate        | STRING(30)    | NOT NULL         |
+| startDate      | STRING(100)    | NOT NULL         |
+| endDate        | STRING(100)    | NOT NULL         |
 
 * `userId` references `Users` table
 * `spotId` references `Spots` table
