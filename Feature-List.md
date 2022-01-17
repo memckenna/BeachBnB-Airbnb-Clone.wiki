@@ -18,6 +18,7 @@ BeachBnB is an online marketplace for lodging, primarily home-stays for beach va
 
 ## 3. Bookings
 * Logged in users can view a vacation rental that they would like to book.
+* Logged in users can view all their bookings.
 * Logged in users can book a vacation rental.
 * Logged in users can edit their vacation rental plans after booking.
 * Logged in users can cancel their bookings.
