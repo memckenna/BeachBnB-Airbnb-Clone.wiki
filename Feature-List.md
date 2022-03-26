@@ -40,3 +40,8 @@ BeachBnB is an online marketplace for lodging, primarily home-stays for beach va
 * Logged in users can delete messages that they have sent to hosts. 
 
 
+## 7. BONUS - Likes
+
+
+
+## 8. BONUS - Wishlists
